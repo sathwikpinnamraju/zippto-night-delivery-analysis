@@ -1,8 +1,8 @@
-# Zippto Night Owl: should night delivery continue?
+# Zippto Night Owl: is midnight grocery delivery worth it?
 
-Solo project by Sathwik.
+Solo data analytics project by Sathwik, using Python, SQL (DuckDB) and Streamlit.
 
-Zippto launched midnight-to-4 AM delivery in four cities on 28 Sep 2026 and waived the delivery fee for a random half of users. The CFO says nights burn cash; Growth says they build a habit. This repo settles it with data.
+Zippto, a 10-minute grocery delivery app, launched midnight-to-4 AM delivery in four cities on 28 Sep 2026 and waived the delivery fee for a random half of users. The CFO says nights burn cash; Growth says they build a habit. This repo settles it with data.
 
 **Decision:** do not roll out free delivery; pause night in Hyderabad and Gurugram; keep Bengaluru and Mumbai as a time-boxed test aiming for about 47 orders per store-night.
 
