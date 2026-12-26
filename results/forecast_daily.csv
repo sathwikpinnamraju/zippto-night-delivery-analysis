@@ -1,0 +1,421 @@
+date,period,city,orders,control_pricing_orders,free_delivery_orders,lower_80,upper_80,lower_95,upper_95,method
+2026-09-28,actual,All cities,581.0,265.0,316.0,,,,,actual
+2026-09-28,actual,Bengaluru,203.0,99.0,104.0,,,,,actual
+2026-09-28,actual,Gurugram,80.0,35.0,45.0,,,,,actual
+2026-09-28,actual,Hyderabad,108.0,49.0,59.0,,,,,actual
+2026-09-28,actual,Mumbai,190.0,82.0,108.0,,,,,actual
+2026-09-29,actual,All cities,536.0,205.0,331.0,,,,,actual
+2026-09-29,actual,Bengaluru,170.0,74.0,96.0,,,,,actual
+2026-09-29,actual,Gurugram,89.0,40.0,49.0,,,,,actual
+2026-09-29,actual,Hyderabad,86.0,28.0,58.0,,,,,actual
+2026-09-29,actual,Mumbai,191.0,63.0,128.0,,,,,actual
+2026-09-30,actual,All cities,635.0,269.0,366.0,,,,,actual
+2026-09-30,actual,Bengaluru,230.0,89.0,141.0,,,,,actual
+2026-09-30,actual,Gurugram,99.0,34.0,65.0,,,,,actual
+2026-09-30,actual,Hyderabad,122.0,56.0,66.0,,,,,actual
+2026-09-30,actual,Mumbai,184.0,90.0,94.0,,,,,actual
+2026-10-01,actual,All cities,559.0,241.0,318.0,,,,,actual
+2026-10-01,actual,Bengaluru,186.0,90.0,96.0,,,,,actual
+2026-10-01,actual,Gurugram,91.0,36.0,55.0,,,,,actual
+2026-10-01,actual,Hyderabad,96.0,45.0,51.0,,,,,actual
+2026-10-01,actual,Mumbai,186.0,70.0,116.0,,,,,actual
+2026-10-02,actual,All cities,526.0,204.0,322.0,,,,,actual
+2026-10-02,actual,Bengaluru,196.0,75.0,121.0,,,,,actual
+2026-10-02,actual,Gurugram,90.0,33.0,57.0,,,,,actual
+2026-10-02,actual,Hyderabad,84.0,30.0,54.0,,,,,actual
+2026-10-02,actual,Mumbai,156.0,66.0,90.0,,,,,actual
+2026-10-03,actual,All cities,523.0,224.0,299.0,,,,,actual
+2026-10-03,actual,Bengaluru,189.0,84.0,105.0,,,,,actual
+2026-10-03,actual,Gurugram,92.0,39.0,53.0,,,,,actual
+2026-10-03,actual,Hyderabad,91.0,47.0,44.0,,,,,actual
+2026-10-03,actual,Mumbai,151.0,54.0,97.0,,,,,actual
+2026-10-04,actual,All cities,586.0,251.0,335.0,,,,,actual
+2026-10-04,actual,Bengaluru,213.0,97.0,116.0,,,,,actual
+2026-10-04,actual,Gurugram,101.0,34.0,67.0,,,,,actual
+2026-10-04,actual,Hyderabad,110.0,50.0,60.0,,,,,actual
+2026-10-04,actual,Mumbai,162.0,70.0,92.0,,,,,actual
+2026-10-05,actual,All cities,536.0,226.0,310.0,,,,,actual
+2026-10-05,actual,Bengaluru,201.0,91.0,110.0,,,,,actual
+2026-10-05,actual,Gurugram,100.0,38.0,62.0,,,,,actual
+2026-10-05,actual,Hyderabad,79.0,32.0,47.0,,,,,actual
+2026-10-05,actual,Mumbai,156.0,65.0,91.0,,,,,actual
+2026-10-06,actual,All cities,534.0,218.0,316.0,,,,,actual
+2026-10-06,actual,Bengaluru,177.0,71.0,106.0,,,,,actual
+2026-10-06,actual,Gurugram,103.0,40.0,63.0,,,,,actual
+2026-10-06,actual,Hyderabad,88.0,41.0,47.0,,,,,actual
+2026-10-06,actual,Mumbai,166.0,66.0,100.0,,,,,actual
+2026-10-07,actual,All cities,514.0,231.0,283.0,,,,,actual
+2026-10-07,actual,Bengaluru,178.0,71.0,107.0,,,,,actual
+2026-10-07,actual,Gurugram,87.0,42.0,45.0,,,,,actual
+2026-10-07,actual,Hyderabad,110.0,53.0,57.0,,,,,actual
+2026-10-07,actual,Mumbai,139.0,65.0,74.0,,,,,actual
+2026-10-08,actual,All cities,520.0,221.0,299.0,,,,,actual
+2026-10-08,actual,Bengaluru,195.0,87.0,108.0,,,,,actual
+2026-10-08,actual,Gurugram,92.0,40.0,52.0,,,,,actual
+2026-10-08,actual,Hyderabad,78.0,36.0,42.0,,,,,actual
+2026-10-08,actual,Mumbai,155.0,58.0,97.0,,,,,actual
+2026-10-09,actual,All cities,551.0,245.0,306.0,,,,,actual
+2026-10-09,actual,Bengaluru,190.0,85.0,105.0,,,,,actual
+2026-10-09,actual,Gurugram,104.0,49.0,55.0,,,,,actual
+2026-10-09,actual,Hyderabad,89.0,32.0,57.0,,,,,actual
+2026-10-09,actual,Mumbai,168.0,79.0,89.0,,,,,actual
+2026-10-10,actual,All cities,587.0,262.0,325.0,,,,,actual
+2026-10-10,actual,Bengaluru,197.0,93.0,104.0,,,,,actual
+2026-10-10,actual,Gurugram,99.0,40.0,59.0,,,,,actual
+2026-10-10,actual,Hyderabad,120.0,51.0,69.0,,,,,actual
+2026-10-10,actual,Mumbai,171.0,78.0,93.0,,,,,actual
+2026-10-11,actual,All cities,524.0,246.0,278.0,,,,,actual
+2026-10-11,actual,Bengaluru,164.0,81.0,83.0,,,,,actual
+2026-10-11,actual,Gurugram,102.0,52.0,50.0,,,,,actual
+2026-10-11,actual,Hyderabad,85.0,43.0,42.0,,,,,actual
+2026-10-11,actual,Mumbai,173.0,70.0,103.0,,,,,actual
+2026-10-12,actual,All cities,518.0,247.0,271.0,,,,,actual
+2026-10-12,actual,Bengaluru,170.0,78.0,92.0,,,,,actual
+2026-10-12,actual,Gurugram,90.0,42.0,48.0,,,,,actual
+2026-10-12,actual,Hyderabad,94.0,45.0,49.0,,,,,actual
+2026-10-12,actual,Mumbai,164.0,82.0,82.0,,,,,actual
+2026-10-13,actual,All cities,564.0,265.0,299.0,,,,,actual
+2026-10-13,actual,Bengaluru,213.0,98.0,115.0,,,,,actual
+2026-10-13,actual,Gurugram,99.0,51.0,48.0,,,,,actual
+2026-10-13,actual,Hyderabad,84.0,48.0,36.0,,,,,actual
+2026-10-13,actual,Mumbai,168.0,68.0,100.0,,,,,actual
+2026-10-14,actual,All cities,532.0,247.0,285.0,,,,,actual
+2026-10-14,actual,Bengaluru,173.0,75.0,98.0,,,,,actual
+2026-10-14,actual,Gurugram,101.0,48.0,53.0,,,,,actual
+2026-10-14,actual,Hyderabad,114.0,56.0,58.0,,,,,actual
+2026-10-14,actual,Mumbai,144.0,68.0,76.0,,,,,actual
+2026-10-15,actual,All cities,551.0,240.0,311.0,,,,,actual
+2026-10-15,actual,Bengaluru,189.0,85.0,104.0,,,,,actual
+2026-10-15,actual,Gurugram,102.0,42.0,60.0,,,,,actual
+2026-10-15,actual,Hyderabad,92.0,41.0,51.0,,,,,actual
+2026-10-15,actual,Mumbai,168.0,72.0,96.0,,,,,actual
+2026-10-16,actual,All cities,546.0,248.0,298.0,,,,,actual
+2026-10-16,actual,Bengaluru,181.0,84.0,97.0,,,,,actual
+2026-10-16,actual,Gurugram,102.0,55.0,47.0,,,,,actual
+2026-10-16,actual,Hyderabad,99.0,35.0,64.0,,,,,actual
+2026-10-16,actual,Mumbai,164.0,74.0,90.0,,,,,actual
+2026-10-17,actual,All cities,532.0,268.0,264.0,,,,,actual
+2026-10-17,actual,Bengaluru,205.0,101.0,104.0,,,,,actual
+2026-10-17,actual,Gurugram,95.0,46.0,49.0,,,,,actual
+2026-10-17,actual,Hyderabad,79.0,36.0,43.0,,,,,actual
+2026-10-17,actual,Mumbai,153.0,85.0,68.0,,,,,actual
+2026-10-18,actual,All cities,548.0,264.0,284.0,,,,,actual
+2026-10-18,actual,Bengaluru,185.0,96.0,89.0,,,,,actual
+2026-10-18,actual,Gurugram,97.0,40.0,57.0,,,,,actual
+2026-10-18,actual,Hyderabad,94.0,52.0,42.0,,,,,actual
+2026-10-18,actual,Mumbai,172.0,76.0,96.0,,,,,actual
+2026-10-19,actual,All cities,490.0,215.0,275.0,,,,,actual
+2026-10-19,actual,Bengaluru,170.0,74.0,96.0,,,,,actual
+2026-10-19,actual,Gurugram,77.0,37.0,40.0,,,,,actual
+2026-10-19,actual,Hyderabad,93.0,37.0,56.0,,,,,actual
+2026-10-19,actual,Mumbai,150.0,67.0,83.0,,,,,actual
+2026-10-20,actual,All cities,521.0,227.0,294.0,,,,,actual
+2026-10-20,actual,Bengaluru,175.0,76.0,99.0,,,,,actual
+2026-10-20,actual,Gurugram,101.0,46.0,55.0,,,,,actual
+2026-10-20,actual,Hyderabad,91.0,40.0,51.0,,,,,actual
+2026-10-20,actual,Mumbai,154.0,65.0,89.0,,,,,actual
+2026-10-21,actual,All cities,527.0,242.0,285.0,,,,,actual
+2026-10-21,actual,Bengaluru,198.0,89.0,109.0,,,,,actual
+2026-10-21,actual,Gurugram,94.0,39.0,55.0,,,,,actual
+2026-10-21,actual,Hyderabad,88.0,43.0,45.0,,,,,actual
+2026-10-21,actual,Mumbai,147.0,71.0,76.0,,,,,actual
+2026-10-22,actual,All cities,496.0,240.0,256.0,,,,,actual
+2026-10-22,actual,Bengaluru,163.0,76.0,87.0,,,,,actual
+2026-10-22,actual,Gurugram,98.0,53.0,45.0,,,,,actual
+2026-10-22,actual,Hyderabad,97.0,46.0,51.0,,,,,actual
+2026-10-22,actual,Mumbai,138.0,65.0,73.0,,,,,actual
+2026-10-23,actual,All cities,521.0,249.0,272.0,,,,,actual
+2026-10-23,actual,Bengaluru,175.0,69.0,106.0,,,,,actual
+2026-10-23,actual,Gurugram,98.0,55.0,43.0,,,,,actual
+2026-10-23,actual,Hyderabad,90.0,46.0,44.0,,,,,actual
+2026-10-23,actual,Mumbai,158.0,79.0,79.0,,,,,actual
+2026-10-24,actual,All cities,472.0,233.0,239.0,,,,,actual
+2026-10-24,actual,Bengaluru,156.0,86.0,70.0,,,,,actual
+2026-10-24,actual,Gurugram,91.0,41.0,50.0,,,,,actual
+2026-10-24,actual,Hyderabad,74.0,35.0,39.0,,,,,actual
+2026-10-24,actual,Mumbai,151.0,71.0,80.0,,,,,actual
+2026-10-25,actual,All cities,533.0,246.0,287.0,,,,,actual
+2026-10-25,actual,Bengaluru,184.0,83.0,101.0,,,,,actual
+2026-10-25,actual,Gurugram,98.0,44.0,54.0,,,,,actual
+2026-10-25,actual,Hyderabad,75.0,38.0,37.0,,,,,actual
+2026-10-25,actual,Mumbai,176.0,81.0,95.0,,,,,actual
+2026-10-26,actual,All cities,480.0,227.0,253.0,,,,,actual
+2026-10-26,actual,Bengaluru,179.0,90.0,89.0,,,,,actual
+2026-10-26,actual,Gurugram,77.0,30.0,47.0,,,,,actual
+2026-10-26,actual,Hyderabad,79.0,37.0,42.0,,,,,actual
+2026-10-26,actual,Mumbai,145.0,70.0,75.0,,,,,actual
+2026-10-27,actual,All cities,522.0,259.0,263.0,,,,,actual
+2026-10-27,actual,Bengaluru,172.0,85.0,87.0,,,,,actual
+2026-10-27,actual,Gurugram,99.0,48.0,51.0,,,,,actual
+2026-10-27,actual,Hyderabad,89.0,44.0,45.0,,,,,actual
+2026-10-27,actual,Mumbai,162.0,82.0,80.0,,,,,actual
+2026-10-28,actual,All cities,543.0,253.0,290.0,,,,,actual
+2026-10-28,actual,Bengaluru,178.0,91.0,87.0,,,,,actual
+2026-10-28,actual,Gurugram,90.0,34.0,56.0,,,,,actual
+2026-10-28,actual,Hyderabad,114.0,57.0,57.0,,,,,actual
+2026-10-28,actual,Mumbai,161.0,71.0,90.0,,,,,actual
+2026-10-29,actual,All cities,471.0,215.0,256.0,,,,,actual
+2026-10-29,actual,Bengaluru,166.0,84.0,82.0,,,,,actual
+2026-10-29,actual,Gurugram,80.0,28.0,52.0,,,,,actual
+2026-10-29,actual,Hyderabad,83.0,44.0,39.0,,,,,actual
+2026-10-29,actual,Mumbai,142.0,59.0,83.0,,,,,actual
+2026-10-30,actual,All cities,521.0,234.0,287.0,,,,,actual
+2026-10-30,actual,Bengaluru,184.0,82.0,102.0,,,,,actual
+2026-10-30,actual,Gurugram,98.0,43.0,55.0,,,,,actual
+2026-10-30,actual,Hyderabad,87.0,45.0,42.0,,,,,actual
+2026-10-30,actual,Mumbai,152.0,64.0,88.0,,,,,actual
+2026-10-31,actual,All cities,494.0,245.0,249.0,,,,,actual
+2026-10-31,actual,Bengaluru,184.0,90.0,94.0,,,,,actual
+2026-10-31,actual,Gurugram,97.0,50.0,47.0,,,,,actual
+2026-10-31,actual,Hyderabad,74.0,34.0,40.0,,,,,actual
+2026-10-31,actual,Mumbai,139.0,71.0,68.0,,,,,actual
+2026-11-01,actual,All cities,507.0,242.0,265.0,,,,,actual
+2026-11-01,actual,Bengaluru,167.0,79.0,88.0,,,,,actual
+2026-11-01,actual,Gurugram,91.0,40.0,51.0,,,,,actual
+2026-11-01,actual,Hyderabad,88.0,49.0,39.0,,,,,actual
+2026-11-01,actual,Mumbai,161.0,74.0,87.0,,,,,actual
+2026-11-02,actual,All cities,521.0,248.0,273.0,,,,,actual
+2026-11-02,actual,Bengaluru,166.0,80.0,86.0,,,,,actual
+2026-11-02,actual,Gurugram,100.0,55.0,45.0,,,,,actual
+2026-11-02,actual,Hyderabad,98.0,46.0,52.0,,,,,actual
+2026-11-02,actual,Mumbai,157.0,67.0,90.0,,,,,actual
+2026-11-03,actual,All cities,525.0,236.0,289.0,,,,,actual
+2026-11-03,actual,Bengaluru,193.0,91.0,102.0,,,,,actual
+2026-11-03,actual,Gurugram,84.0,37.0,47.0,,,,,actual
+2026-11-03,actual,Hyderabad,82.0,38.0,44.0,,,,,actual
+2026-11-03,actual,Mumbai,166.0,70.0,96.0,,,,,actual
+2026-11-04,actual,All cities,502.0,237.0,265.0,,,,,actual
+2026-11-04,actual,Bengaluru,169.0,75.0,94.0,,,,,actual
+2026-11-04,actual,Gurugram,96.0,49.0,47.0,,,,,actual
+2026-11-04,actual,Hyderabad,84.0,41.0,43.0,,,,,actual
+2026-11-04,actual,Mumbai,153.0,72.0,81.0,,,,,actual
+2026-11-05,actual,All cities,522.0,259.0,263.0,,,,,actual
+2026-11-05,actual,Bengaluru,144.0,70.0,74.0,,,,,actual
+2026-11-05,actual,Gurugram,105.0,57.0,48.0,,,,,actual
+2026-11-05,actual,Hyderabad,99.0,52.0,47.0,,,,,actual
+2026-11-05,actual,Mumbai,174.0,80.0,94.0,,,,,actual
+2026-11-06,actual,All cities,524.0,247.0,277.0,,,,,actual
+2026-11-06,actual,Bengaluru,176.0,84.0,92.0,,,,,actual
+2026-11-06,actual,Gurugram,92.0,41.0,51.0,,,,,actual
+2026-11-06,actual,Hyderabad,88.0,45.0,43.0,,,,,actual
+2026-11-06,actual,Mumbai,168.0,77.0,91.0,,,,,actual
+2026-11-07,actual,All cities,529.0,247.0,282.0,,,,,actual
+2026-11-07,actual,Bengaluru,179.0,81.0,98.0,,,,,actual
+2026-11-07,actual,Gurugram,96.0,43.0,53.0,,,,,actual
+2026-11-07,actual,Hyderabad,89.0,44.0,45.0,,,,,actual
+2026-11-07,actual,Mumbai,165.0,79.0,86.0,,,,,actual
+2026-11-08,actual,All cities,514.0,229.0,285.0,,,,,actual
+2026-11-08,actual,Bengaluru,190.0,90.0,100.0,,,,,actual
+2026-11-08,actual,Gurugram,81.0,32.0,49.0,,,,,actual
+2026-11-08,actual,Hyderabad,89.0,41.0,48.0,,,,,actual
+2026-11-08,actual,Mumbai,154.0,66.0,88.0,,,,,actual
+2026-11-09,actual,All cities,509.0,268.0,241.0,,,,,actual
+2026-11-09,actual,Bengaluru,145.0,73.0,72.0,,,,,actual
+2026-11-09,actual,Gurugram,104.0,56.0,48.0,,,,,actual
+2026-11-09,actual,Hyderabad,100.0,50.0,50.0,,,,,actual
+2026-11-09,actual,Mumbai,160.0,89.0,71.0,,,,,actual
+2026-11-10,actual,All cities,522.0,248.0,274.0,,,,,actual
+2026-11-10,actual,Bengaluru,166.0,80.0,86.0,,,,,actual
+2026-11-10,actual,Gurugram,93.0,48.0,45.0,,,,,actual
+2026-11-10,actual,Hyderabad,74.0,35.0,39.0,,,,,actual
+2026-11-10,actual,Mumbai,189.0,85.0,104.0,,,,,actual
+2026-11-11,actual,All cities,504.0,228.0,276.0,,,,,actual
+2026-11-11,actual,Bengaluru,172.0,86.0,86.0,,,,,actual
+2026-11-11,actual,Gurugram,91.0,35.0,56.0,,,,,actual
+2026-11-11,actual,Hyderabad,92.0,44.0,48.0,,,,,actual
+2026-11-11,actual,Mumbai,149.0,63.0,86.0,,,,,actual
+2026-11-12,actual,All cities,510.0,249.0,261.0,,,,,actual
+2026-11-12,actual,Bengaluru,171.0,84.0,87.0,,,,,actual
+2026-11-12,actual,Gurugram,94.0,44.0,50.0,,,,,actual
+2026-11-12,actual,Hyderabad,94.0,52.0,42.0,,,,,actual
+2026-11-12,actual,Mumbai,151.0,69.0,82.0,,,,,actual
+2026-11-13,actual,All cities,505.0,246.0,259.0,,,,,actual
+2026-11-13,actual,Bengaluru,158.0,77.0,81.0,,,,,actual
+2026-11-13,actual,Gurugram,91.0,42.0,49.0,,,,,actual
+2026-11-13,actual,Hyderabad,85.0,45.0,40.0,,,,,actual
+2026-11-13,actual,Mumbai,171.0,82.0,89.0,,,,,actual
+2026-11-14,actual,All cities,524.0,254.0,270.0,,,,,actual
+2026-11-14,actual,Bengaluru,174.0,90.0,84.0,,,,,actual
+2026-11-14,actual,Gurugram,99.0,43.0,56.0,,,,,actual
+2026-11-14,actual,Hyderabad,86.0,42.0,44.0,,,,,actual
+2026-11-14,actual,Mumbai,165.0,79.0,86.0,,,,,actual
+2026-11-15,actual,All cities,493.0,218.0,275.0,,,,,actual
+2026-11-15,actual,Bengaluru,188.0,78.0,110.0,,,,,actual
+2026-11-15,actual,Gurugram,90.0,36.0,54.0,,,,,actual
+2026-11-15,actual,Hyderabad,92.0,43.0,49.0,,,,,actual
+2026-11-15,actual,Mumbai,123.0,61.0,62.0,,,,,actual
+2026-11-16,actual,All cities,499.0,254.0,245.0,,,,,actual
+2026-11-16,actual,Bengaluru,182.0,98.0,84.0,,,,,actual
+2026-11-16,actual,Gurugram,92.0,42.0,50.0,,,,,actual
+2026-11-16,actual,Hyderabad,83.0,45.0,38.0,,,,,actual
+2026-11-16,actual,Mumbai,142.0,69.0,73.0,,,,,actual
+2026-11-17,actual,All cities,516.0,261.0,255.0,,,,,actual
+2026-11-17,actual,Bengaluru,186.0,91.0,95.0,,,,,actual
+2026-11-17,actual,Gurugram,79.0,37.0,42.0,,,,,actual
+2026-11-17,actual,Hyderabad,80.0,48.0,32.0,,,,,actual
+2026-11-17,actual,Mumbai,171.0,85.0,86.0,,,,,actual
+2026-11-18,actual,All cities,551.0,268.0,283.0,,,,,actual
+2026-11-18,actual,Bengaluru,173.0,91.0,82.0,,,,,actual
+2026-11-18,actual,Gurugram,97.0,47.0,50.0,,,,,actual
+2026-11-18,actual,Hyderabad,96.0,40.0,56.0,,,,,actual
+2026-11-18,actual,Mumbai,185.0,90.0,95.0,,,,,actual
+2026-11-19,actual,All cities,447.0,232.0,215.0,,,,,actual
+2026-11-19,actual,Bengaluru,144.0,79.0,65.0,,,,,actual
+2026-11-19,actual,Gurugram,88.0,43.0,45.0,,,,,actual
+2026-11-19,actual,Hyderabad,84.0,43.0,41.0,,,,,actual
+2026-11-19,actual,Mumbai,131.0,67.0,64.0,,,,,actual
+2026-11-20,actual,All cities,516.0,243.0,273.0,,,,,actual
+2026-11-20,actual,Bengaluru,178.0,89.0,89.0,,,,,actual
+2026-11-20,actual,Gurugram,98.0,45.0,53.0,,,,,actual
+2026-11-20,actual,Hyderabad,73.0,34.0,39.0,,,,,actual
+2026-11-20,actual,Mumbai,167.0,75.0,92.0,,,,,actual
+2026-11-21,actual,All cities,505.0,245.0,260.0,,,,,actual
+2026-11-21,actual,Bengaluru,182.0,87.0,95.0,,,,,actual
+2026-11-21,actual,Gurugram,82.0,36.0,46.0,,,,,actual
+2026-11-21,actual,Hyderabad,75.0,40.0,35.0,,,,,actual
+2026-11-21,actual,Mumbai,166.0,82.0,84.0,,,,,actual
+2026-11-22,actual,All cities,504.0,258.0,246.0,,,,,actual
+2026-11-22,actual,Bengaluru,178.0,99.0,79.0,,,,,actual
+2026-11-22,actual,Gurugram,83.0,53.0,30.0,,,,,actual
+2026-11-22,actual,Hyderabad,94.0,37.0,57.0,,,,,actual
+2026-11-22,actual,Mumbai,149.0,69.0,80.0,,,,,actual
+2026-11-23,forecast,All cities,507.5,248.0,259.5,493.0,524.0,447.0,551.0,naive_last_2_weeks_average
+2026-11-23,forecast,Bengaluru,171.21428571428572,85.85714285714286,85.35714285714286,145.0,186.0,144.0,188.0,naive_last_2_weeks_average
+2026-11-23,forecast,Gurugram,91.5,43.357142857142854,48.142857142857146,82.0,99.0,79.0,104.0,naive_last_2_weeks_average
+2026-11-23,forecast,Hyderabad,86.28571428571428,42.714285714285715,43.57142857142857,74.0,96.0,73.0,100.0,naive_last_2_weeks_average
+2026-11-23,forecast,Mumbai,158.5,76.07142857142857,82.42857142857143,131.0,185.0,123.0,189.0,naive_last_2_weeks_average
+2026-11-24,forecast,All cities,507.5,248.0,259.5,493.0,524.0,447.0,551.0,naive_last_2_weeks_average
+2026-11-24,forecast,Bengaluru,171.21428571428572,85.85714285714286,85.35714285714286,145.0,186.0,144.0,188.0,naive_last_2_weeks_average
+2026-11-24,forecast,Gurugram,91.5,43.357142857142854,48.142857142857146,82.0,99.0,79.0,104.0,naive_last_2_weeks_average
+2026-11-24,forecast,Hyderabad,86.28571428571428,42.714285714285715,43.57142857142857,74.0,96.0,73.0,100.0,naive_last_2_weeks_average
+2026-11-24,forecast,Mumbai,158.5,76.07142857142857,82.42857142857143,131.0,185.0,123.0,189.0,naive_last_2_weeks_average
+2026-11-25,forecast,All cities,507.5,248.0,259.5,493.0,524.0,447.0,551.0,naive_last_2_weeks_average
+2026-11-25,forecast,Bengaluru,171.21428571428572,85.85714285714286,85.35714285714286,145.0,186.0,144.0,188.0,naive_last_2_weeks_average
+2026-11-25,forecast,Gurugram,91.5,43.357142857142854,48.142857142857146,82.0,99.0,79.0,104.0,naive_last_2_weeks_average
+2026-11-25,forecast,Hyderabad,86.28571428571428,42.714285714285715,43.57142857142857,74.0,96.0,73.0,100.0,naive_last_2_weeks_average
+2026-11-25,forecast,Mumbai,158.5,76.07142857142857,82.42857142857143,131.0,185.0,123.0,189.0,naive_last_2_weeks_average
+2026-11-26,forecast,All cities,507.5,248.0,259.5,493.0,524.0,447.0,551.0,naive_last_2_weeks_average
+2026-11-26,forecast,Bengaluru,171.21428571428572,85.85714285714286,85.35714285714286,145.0,186.0,144.0,188.0,naive_last_2_weeks_average
+2026-11-26,forecast,Gurugram,91.5,43.357142857142854,48.142857142857146,82.0,99.0,79.0,104.0,naive_last_2_weeks_average
+2026-11-26,forecast,Hyderabad,86.28571428571428,42.714285714285715,43.57142857142857,74.0,96.0,73.0,100.0,naive_last_2_weeks_average
+2026-11-26,forecast,Mumbai,158.5,76.07142857142857,82.42857142857143,131.0,185.0,123.0,189.0,naive_last_2_weeks_average
+2026-11-27,forecast,All cities,507.5,248.0,259.5,493.0,524.0,447.0,551.0,naive_last_2_weeks_average
+2026-11-27,forecast,Bengaluru,171.21428571428572,85.85714285714286,85.35714285714286,145.0,186.0,144.0,188.0,naive_last_2_weeks_average
+2026-11-27,forecast,Gurugram,91.5,43.357142857142854,48.142857142857146,82.0,99.0,79.0,104.0,naive_last_2_weeks_average
+2026-11-27,forecast,Hyderabad,86.28571428571428,42.714285714285715,43.57142857142857,74.0,96.0,73.0,100.0,naive_last_2_weeks_average
+2026-11-27,forecast,Mumbai,158.5,76.07142857142857,82.42857142857143,131.0,185.0,123.0,189.0,naive_last_2_weeks_average
+2026-11-28,forecast,All cities,507.5,248.0,259.5,493.0,524.0,447.0,551.0,naive_last_2_weeks_average
+2026-11-28,forecast,Bengaluru,171.21428571428572,85.85714285714286,85.35714285714286,145.0,186.0,144.0,188.0,naive_last_2_weeks_average
+2026-11-28,forecast,Gurugram,91.5,43.357142857142854,48.142857142857146,82.0,99.0,79.0,104.0,naive_last_2_weeks_average
+2026-11-28,forecast,Hyderabad,86.28571428571428,42.714285714285715,43.57142857142857,74.0,96.0,73.0,100.0,naive_last_2_weeks_average
+2026-11-28,forecast,Mumbai,158.5,76.07142857142857,82.42857142857143,131.0,185.0,123.0,189.0,naive_last_2_weeks_average
+2026-11-29,forecast,All cities,507.5,248.0,259.5,493.0,524.0,447.0,551.0,naive_last_2_weeks_average
+2026-11-29,forecast,Bengaluru,171.21428571428572,85.85714285714286,85.35714285714286,145.0,186.0,144.0,188.0,naive_last_2_weeks_average
+2026-11-29,forecast,Gurugram,91.5,43.357142857142854,48.142857142857146,82.0,99.0,79.0,104.0,naive_last_2_weeks_average
+2026-11-29,forecast,Hyderabad,86.28571428571428,42.714285714285715,43.57142857142857,74.0,96.0,73.0,100.0,naive_last_2_weeks_average
+2026-11-29,forecast,Mumbai,158.5,76.07142857142857,82.42857142857143,131.0,185.0,123.0,189.0,naive_last_2_weeks_average
+2026-11-30,forecast,All cities,507.5,248.0,259.5,493.0,524.0,447.0,551.0,naive_last_2_weeks_average
+2026-11-30,forecast,Bengaluru,171.21428571428572,85.85714285714286,85.35714285714286,145.0,186.0,144.0,188.0,naive_last_2_weeks_average
+2026-11-30,forecast,Gurugram,91.5,43.357142857142854,48.142857142857146,82.0,99.0,79.0,104.0,naive_last_2_weeks_average
+2026-11-30,forecast,Hyderabad,86.28571428571428,42.714285714285715,43.57142857142857,74.0,96.0,73.0,100.0,naive_last_2_weeks_average
+2026-11-30,forecast,Mumbai,158.5,76.07142857142857,82.42857142857143,131.0,185.0,123.0,189.0,naive_last_2_weeks_average
+2026-12-01,forecast,All cities,507.5,248.0,259.5,493.0,524.0,447.0,551.0,naive_last_2_weeks_average
+2026-12-01,forecast,Bengaluru,171.21428571428572,85.85714285714286,85.35714285714286,145.0,186.0,144.0,188.0,naive_last_2_weeks_average
+2026-12-01,forecast,Gurugram,91.5,43.357142857142854,48.142857142857146,82.0,99.0,79.0,104.0,naive_last_2_weeks_average
+2026-12-01,forecast,Hyderabad,86.28571428571428,42.714285714285715,43.57142857142857,74.0,96.0,73.0,100.0,naive_last_2_weeks_average
+2026-12-01,forecast,Mumbai,158.5,76.07142857142857,82.42857142857143,131.0,185.0,123.0,189.0,naive_last_2_weeks_average
+2026-12-02,forecast,All cities,507.5,248.0,259.5,493.0,524.0,447.0,551.0,naive_last_2_weeks_average
+2026-12-02,forecast,Bengaluru,171.21428571428572,85.85714285714286,85.35714285714286,145.0,186.0,144.0,188.0,naive_last_2_weeks_average
+2026-12-02,forecast,Gurugram,91.5,43.357142857142854,48.142857142857146,82.0,99.0,79.0,104.0,naive_last_2_weeks_average
+2026-12-02,forecast,Hyderabad,86.28571428571428,42.714285714285715,43.57142857142857,74.0,96.0,73.0,100.0,naive_last_2_weeks_average
+2026-12-02,forecast,Mumbai,158.5,76.07142857142857,82.42857142857143,131.0,185.0,123.0,189.0,naive_last_2_weeks_average
+2026-12-03,forecast,All cities,507.5,248.0,259.5,493.0,524.0,447.0,551.0,naive_last_2_weeks_average
+2026-12-03,forecast,Bengaluru,171.21428571428572,85.85714285714286,85.35714285714286,145.0,186.0,144.0,188.0,naive_last_2_weeks_average
+2026-12-03,forecast,Gurugram,91.5,43.357142857142854,48.142857142857146,82.0,99.0,79.0,104.0,naive_last_2_weeks_average
+2026-12-03,forecast,Hyderabad,86.28571428571428,42.714285714285715,43.57142857142857,74.0,96.0,73.0,100.0,naive_last_2_weeks_average
+2026-12-03,forecast,Mumbai,158.5,76.07142857142857,82.42857142857143,131.0,185.0,123.0,189.0,naive_last_2_weeks_average
+2026-12-04,forecast,All cities,507.5,248.0,259.5,493.0,524.0,447.0,551.0,naive_last_2_weeks_average
+2026-12-04,forecast,Bengaluru,171.21428571428572,85.85714285714286,85.35714285714286,145.0,186.0,144.0,188.0,naive_last_2_weeks_average
+2026-12-04,forecast,Gurugram,91.5,43.357142857142854,48.142857142857146,82.0,99.0,79.0,104.0,naive_last_2_weeks_average
+2026-12-04,forecast,Hyderabad,86.28571428571428,42.714285714285715,43.57142857142857,74.0,96.0,73.0,100.0,naive_last_2_weeks_average
+2026-12-04,forecast,Mumbai,158.5,76.07142857142857,82.42857142857143,131.0,185.0,123.0,189.0,naive_last_2_weeks_average
+2026-12-05,forecast,All cities,507.5,248.0,259.5,493.0,524.0,447.0,551.0,naive_last_2_weeks_average
+2026-12-05,forecast,Bengaluru,171.21428571428572,85.85714285714286,85.35714285714286,145.0,186.0,144.0,188.0,naive_last_2_weeks_average
+2026-12-05,forecast,Gurugram,91.5,43.357142857142854,48.142857142857146,82.0,99.0,79.0,104.0,naive_last_2_weeks_average
+2026-12-05,forecast,Hyderabad,86.28571428571428,42.714285714285715,43.57142857142857,74.0,96.0,73.0,100.0,naive_last_2_weeks_average
+2026-12-05,forecast,Mumbai,158.5,76.07142857142857,82.42857142857143,131.0,185.0,123.0,189.0,naive_last_2_weeks_average
+2026-12-06,forecast,All cities,507.5,248.0,259.5,493.0,524.0,447.0,551.0,naive_last_2_weeks_average
+2026-12-06,forecast,Bengaluru,171.21428571428572,85.85714285714286,85.35714285714286,145.0,186.0,144.0,188.0,naive_last_2_weeks_average
+2026-12-06,forecast,Gurugram,91.5,43.357142857142854,48.142857142857146,82.0,99.0,79.0,104.0,naive_last_2_weeks_average
+2026-12-06,forecast,Hyderabad,86.28571428571428,42.714285714285715,43.57142857142857,74.0,96.0,73.0,100.0,naive_last_2_weeks_average
+2026-12-06,forecast,Mumbai,158.5,76.07142857142857,82.42857142857143,131.0,185.0,123.0,189.0,naive_last_2_weeks_average
+2026-12-07,forecast,All cities,507.5,248.0,259.5,493.0,524.0,447.0,551.0,naive_last_2_weeks_average
+2026-12-07,forecast,Bengaluru,171.21428571428572,85.85714285714286,85.35714285714286,145.0,186.0,144.0,188.0,naive_last_2_weeks_average
+2026-12-07,forecast,Gurugram,91.5,43.357142857142854,48.142857142857146,82.0,99.0,79.0,104.0,naive_last_2_weeks_average
+2026-12-07,forecast,Hyderabad,86.28571428571428,42.714285714285715,43.57142857142857,74.0,96.0,73.0,100.0,naive_last_2_weeks_average
+2026-12-07,forecast,Mumbai,158.5,76.07142857142857,82.42857142857143,131.0,185.0,123.0,189.0,naive_last_2_weeks_average
+2026-12-08,forecast,All cities,507.5,248.0,259.5,493.0,524.0,447.0,551.0,naive_last_2_weeks_average
+2026-12-08,forecast,Bengaluru,171.21428571428572,85.85714285714286,85.35714285714286,145.0,186.0,144.0,188.0,naive_last_2_weeks_average
+2026-12-08,forecast,Gurugram,91.5,43.357142857142854,48.142857142857146,82.0,99.0,79.0,104.0,naive_last_2_weeks_average
+2026-12-08,forecast,Hyderabad,86.28571428571428,42.714285714285715,43.57142857142857,74.0,96.0,73.0,100.0,naive_last_2_weeks_average
+2026-12-08,forecast,Mumbai,158.5,76.07142857142857,82.42857142857143,131.0,185.0,123.0,189.0,naive_last_2_weeks_average
+2026-12-09,forecast,All cities,507.5,248.0,259.5,493.0,524.0,447.0,551.0,naive_last_2_weeks_average
+2026-12-09,forecast,Bengaluru,171.21428571428572,85.85714285714286,85.35714285714286,145.0,186.0,144.0,188.0,naive_last_2_weeks_average
+2026-12-09,forecast,Gurugram,91.5,43.357142857142854,48.142857142857146,82.0,99.0,79.0,104.0,naive_last_2_weeks_average
+2026-12-09,forecast,Hyderabad,86.28571428571428,42.714285714285715,43.57142857142857,74.0,96.0,73.0,100.0,naive_last_2_weeks_average
+2026-12-09,forecast,Mumbai,158.5,76.07142857142857,82.42857142857143,131.0,185.0,123.0,189.0,naive_last_2_weeks_average
+2026-12-10,forecast,All cities,507.5,248.0,259.5,493.0,524.0,447.0,551.0,naive_last_2_weeks_average
+2026-12-10,forecast,Bengaluru,171.21428571428572,85.85714285714286,85.35714285714286,145.0,186.0,144.0,188.0,naive_last_2_weeks_average
+2026-12-10,forecast,Gurugram,91.5,43.357142857142854,48.142857142857146,82.0,99.0,79.0,104.0,naive_last_2_weeks_average
+2026-12-10,forecast,Hyderabad,86.28571428571428,42.714285714285715,43.57142857142857,74.0,96.0,73.0,100.0,naive_last_2_weeks_average
+2026-12-10,forecast,Mumbai,158.5,76.07142857142857,82.42857142857143,131.0,185.0,123.0,189.0,naive_last_2_weeks_average
+2026-12-11,forecast,All cities,507.5,248.0,259.5,493.0,524.0,447.0,551.0,naive_last_2_weeks_average
+2026-12-11,forecast,Bengaluru,171.21428571428572,85.85714285714286,85.35714285714286,145.0,186.0,144.0,188.0,naive_last_2_weeks_average
+2026-12-11,forecast,Gurugram,91.5,43.357142857142854,48.142857142857146,82.0,99.0,79.0,104.0,naive_last_2_weeks_average
+2026-12-11,forecast,Hyderabad,86.28571428571428,42.714285714285715,43.57142857142857,74.0,96.0,73.0,100.0,naive_last_2_weeks_average
+2026-12-11,forecast,Mumbai,158.5,76.07142857142857,82.42857142857143,131.0,185.0,123.0,189.0,naive_last_2_weeks_average
+2026-12-12,forecast,All cities,507.5,248.0,259.5,493.0,524.0,447.0,551.0,naive_last_2_weeks_average
+2026-12-12,forecast,Bengaluru,171.21428571428572,85.85714285714286,85.35714285714286,145.0,186.0,144.0,188.0,naive_last_2_weeks_average
+2026-12-12,forecast,Gurugram,91.5,43.357142857142854,48.142857142857146,82.0,99.0,79.0,104.0,naive_last_2_weeks_average
+2026-12-12,forecast,Hyderabad,86.28571428571428,42.714285714285715,43.57142857142857,74.0,96.0,73.0,100.0,naive_last_2_weeks_average
+2026-12-12,forecast,Mumbai,158.5,76.07142857142857,82.42857142857143,131.0,185.0,123.0,189.0,naive_last_2_weeks_average
+2026-12-13,forecast,All cities,507.5,248.0,259.5,493.0,524.0,447.0,551.0,naive_last_2_weeks_average
+2026-12-13,forecast,Bengaluru,171.21428571428572,85.85714285714286,85.35714285714286,145.0,186.0,144.0,188.0,naive_last_2_weeks_average
+2026-12-13,forecast,Gurugram,91.5,43.357142857142854,48.142857142857146,82.0,99.0,79.0,104.0,naive_last_2_weeks_average
+2026-12-13,forecast,Hyderabad,86.28571428571428,42.714285714285715,43.57142857142857,74.0,96.0,73.0,100.0,naive_last_2_weeks_average
+2026-12-13,forecast,Mumbai,158.5,76.07142857142857,82.42857142857143,131.0,185.0,123.0,189.0,naive_last_2_weeks_average
+2026-12-14,forecast,All cities,507.5,248.0,259.5,493.0,524.0,447.0,551.0,naive_last_2_weeks_average
+2026-12-14,forecast,Bengaluru,171.21428571428572,85.85714285714286,85.35714285714286,145.0,186.0,144.0,188.0,naive_last_2_weeks_average
+2026-12-14,forecast,Gurugram,91.5,43.357142857142854,48.142857142857146,82.0,99.0,79.0,104.0,naive_last_2_weeks_average
+2026-12-14,forecast,Hyderabad,86.28571428571428,42.714285714285715,43.57142857142857,74.0,96.0,73.0,100.0,naive_last_2_weeks_average
+2026-12-14,forecast,Mumbai,158.5,76.07142857142857,82.42857142857143,131.0,185.0,123.0,189.0,naive_last_2_weeks_average
+2026-12-15,forecast,All cities,507.5,248.0,259.5,493.0,524.0,447.0,551.0,naive_last_2_weeks_average
+2026-12-15,forecast,Bengaluru,171.21428571428572,85.85714285714286,85.35714285714286,145.0,186.0,144.0,188.0,naive_last_2_weeks_average
+2026-12-15,forecast,Gurugram,91.5,43.357142857142854,48.142857142857146,82.0,99.0,79.0,104.0,naive_last_2_weeks_average
+2026-12-15,forecast,Hyderabad,86.28571428571428,42.714285714285715,43.57142857142857,74.0,96.0,73.0,100.0,naive_last_2_weeks_average
+2026-12-15,forecast,Mumbai,158.5,76.07142857142857,82.42857142857143,131.0,185.0,123.0,189.0,naive_last_2_weeks_average
+2026-12-16,forecast,All cities,507.5,248.0,259.5,493.0,524.0,447.0,551.0,naive_last_2_weeks_average
+2026-12-16,forecast,Bengaluru,171.21428571428572,85.85714285714286,85.35714285714286,145.0,186.0,144.0,188.0,naive_last_2_weeks_average
+2026-12-16,forecast,Gurugram,91.5,43.357142857142854,48.142857142857146,82.0,99.0,79.0,104.0,naive_last_2_weeks_average
+2026-12-16,forecast,Hyderabad,86.28571428571428,42.714285714285715,43.57142857142857,74.0,96.0,73.0,100.0,naive_last_2_weeks_average
+2026-12-16,forecast,Mumbai,158.5,76.07142857142857,82.42857142857143,131.0,185.0,123.0,189.0,naive_last_2_weeks_average
+2026-12-17,forecast,All cities,507.5,248.0,259.5,493.0,524.0,447.0,551.0,naive_last_2_weeks_average
+2026-12-17,forecast,Bengaluru,171.21428571428572,85.85714285714286,85.35714285714286,145.0,186.0,144.0,188.0,naive_last_2_weeks_average
+2026-12-17,forecast,Gurugram,91.5,43.357142857142854,48.142857142857146,82.0,99.0,79.0,104.0,naive_last_2_weeks_average
+2026-12-17,forecast,Hyderabad,86.28571428571428,42.714285714285715,43.57142857142857,74.0,96.0,73.0,100.0,naive_last_2_weeks_average
+2026-12-17,forecast,Mumbai,158.5,76.07142857142857,82.42857142857143,131.0,185.0,123.0,189.0,naive_last_2_weeks_average
+2026-12-18,forecast,All cities,507.5,248.0,259.5,493.0,524.0,447.0,551.0,naive_last_2_weeks_average
+2026-12-18,forecast,Bengaluru,171.21428571428572,85.85714285714286,85.35714285714286,145.0,186.0,144.0,188.0,naive_last_2_weeks_average
+2026-12-18,forecast,Gurugram,91.5,43.357142857142854,48.142857142857146,82.0,99.0,79.0,104.0,naive_last_2_weeks_average
+2026-12-18,forecast,Hyderabad,86.28571428571428,42.714285714285715,43.57142857142857,74.0,96.0,73.0,100.0,naive_last_2_weeks_average
+2026-12-18,forecast,Mumbai,158.5,76.07142857142857,82.42857142857143,131.0,185.0,123.0,189.0,naive_last_2_weeks_average
+2026-12-19,forecast,All cities,507.5,248.0,259.5,493.0,524.0,447.0,551.0,naive_last_2_weeks_average
+2026-12-19,forecast,Bengaluru,171.21428571428572,85.85714285714286,85.35714285714286,145.0,186.0,144.0,188.0,naive_last_2_weeks_average
+2026-12-19,forecast,Gurugram,91.5,43.357142857142854,48.142857142857146,82.0,99.0,79.0,104.0,naive_last_2_weeks_average
+2026-12-19,forecast,Hyderabad,86.28571428571428,42.714285714285715,43.57142857142857,74.0,96.0,73.0,100.0,naive_last_2_weeks_average
+2026-12-19,forecast,Mumbai,158.5,76.07142857142857,82.42857142857143,131.0,185.0,123.0,189.0,naive_last_2_weeks_average
+2026-12-20,forecast,All cities,507.5,248.0,259.5,493.0,524.0,447.0,551.0,naive_last_2_weeks_average
+2026-12-20,forecast,Bengaluru,171.21428571428572,85.85714285714286,85.35714285714286,145.0,186.0,144.0,188.0,naive_last_2_weeks_average
+2026-12-20,forecast,Gurugram,91.5,43.357142857142854,48.142857142857146,82.0,99.0,79.0,104.0,naive_last_2_weeks_average
+2026-12-20,forecast,Hyderabad,86.28571428571428,42.714285714285715,43.57142857142857,74.0,96.0,73.0,100.0,naive_last_2_weeks_average
+2026-12-20,forecast,Mumbai,158.5,76.07142857142857,82.42857142857143,131.0,185.0,123.0,189.0,naive_last_2_weeks_average

@@ -1,0 +1,21 @@
+method,city,mae_orders,mape_percent,beats_last_2_weeks_average
+seasonal_naive4,Bengaluru,10.178571428571429,6.338362066133087,False
+seasonal_naive4,Gurugram,6.75,7.586671918451586,False
+seasonal_naive4,Hyderabad,7.571428571428571,9.100744936922156,False
+seasonal_naive4,Mumbai,15.821428571428571,10.355082780590804,False
+seasonal_naive4,All cities,18.285714285714285,3.6965893656227147,False
+dow_linear_trend,Bengaluru,13.281356887624938,7.724564219536097,False
+dow_linear_trend,Gurugram,6.349425265942768,7.060118900714472,False
+dow_linear_trend,Hyderabad,5.843181599159606,6.6642278594458855,True
+dow_linear_trend,Mumbai,17.124123695236854,10.725068689331057,False
+dow_linear_trend,All cities,22.49254664808053,4.401353564664405,False
+weekly_exp_smoothing,Bengaluru,10.268640000000001,6.400668969710936,False
+weekly_exp_smoothing,Gurugram,5.674491428571427,6.380123053720502,False
+weekly_exp_smoothing,Hyderabad,6.654171428571429,8.110532817015132,True
+weekly_exp_smoothing,Mumbai,15.039474285714286,9.956249199504178,True
+weekly_exp_smoothing,All cities,17.78361142857147,3.612882946654665,False
+naive_last_2_weeks_average,Bengaluru,10.040816326530612,6.267996266351478,False
+naive_last_2_weeks_average,Gurugram,5.214285714285714,5.815873365062169,False
+naive_last_2_weeks_average,Hyderabad,7.540816326530613,9.152859198520137,False
+naive_last_2_weeks_average,Mumbai,15.346938775510202,9.950783433390402,False
+naive_last_2_weeks_average,All cities,14.5,2.9424018948040773,False

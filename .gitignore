@@ -1,0 +1,17 @@
+/orders.csv
+/customers.csv
+/stores.csv
+/riders.csv
+/experiment_assignment.csv
+/cost_rider_by_hour.csv
+/cost_sheet.json
+/clean.duckdb
+*.zip
+*_run*.txt
+__pycache__/
+.pytest_cache/
+.vscode/
+.streamlit/secrets.toml
+.env
+
+questions.md
