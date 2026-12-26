@@ -9,7 +9,7 @@ Zippto launched midnight-to-4 AM delivery in four cities on 28 Sep 2026 and waiv
 | Deliverable | Where |
 |---|---|
 | Report with CFO memo (page 1) | [REPORT.pdf](REPORT.pdf) |
-| Live dashboard | [http://localhost:8501/] |
+| Live dashboard: http://localhost:8501/ 
 | 12 answers with queries | `answers.md`, `queries.sql` |
 | Data quality (M1) | `results/m1_table.md`, `results/data_issues.md`, `results/sweep.md` |
 | Unit economics (M2) | `results/breakeven.md`, `results/hour_band.csv`, `results/night_day.csv`, `results/city_night_day.csv` |
